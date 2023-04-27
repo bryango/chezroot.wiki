@@ -8,6 +8,8 @@
 - checkouts upon `/` are impossible due to insufficient permissions
 - this is intentional. It's good for safety.
 
+However, this also means that it's difficult to manage documentations (such as this one) in tree. Fortunately, github provides a convenient wiki feature, so the README for this repo will be maintained here.
+
 ## whitelist
 
 The files that this repo tracks is defined through [`~/apps/chezroot.git/info/exclude`](https://github.com/bryango/cheznous/blob/-/apps/chezroot.git/info/exclude).
