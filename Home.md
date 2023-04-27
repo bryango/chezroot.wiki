@@ -1,4 +1,4 @@
-**chezroot** is the repo for config files from my root `/`. The name is a derivative of the home manager [**chezmoi**](chezmoi.io)
+**chezroot** is the repo for config files from my root `/`. The name is a derivative of the home manager [**chezmoi**](chezmoi.io). Similarly, a public repo for my `$HOME` is maintained at **https://github.com/bryango/cheznous**, which is managed with chezmoi.
 
 ## management
 
