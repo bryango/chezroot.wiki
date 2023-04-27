@@ -1,11 +1,11 @@
-**chezroot** is the repo for config files from my root `/`. The name is a derivative of the home manager [chezmoi](chezmoi.io),
+**chezroot** is the repo for config files from my root `/`. The name is a derivative of the home manager [**chezmoi**](chezmoi.io)
 
 ## management
 
 - the index is a bare git repo located at `$HOME/apps/chezroot.git/`
 - the repo is thus `$USER` owned, and sees only `$USER`-readable files in `/`
 - the repo only tracks `/` changes passively, it _never_ "back-reacts" on `/`
-- checkouts are impossible due to insufficient permissions
+- checkouts upon `/` are impossible due to insufficient permissions
 - this is intentional. It's good for safety.
 
 ## whitelist
