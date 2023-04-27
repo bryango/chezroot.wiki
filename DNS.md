@@ -1,7 +1,9 @@
 Here we document some DNS related stuff, migrated from https://github.com/bryango/technotes.
 
 By default the DNS is handled by NetworkManager alone.
-On the other hand, apps like `tailscale` will attempt to write to `/etc/resolv.conf` which results in conflicts. `resolvconf` is an interface (standard?) to manage `/etc/resolv.conf`. Unsurprisingly, systemd has a built-in `resolvconf`, but do not be tempted! We shall use `openresolv` & `unbound`, set up below. If the app, in this case `tailscale`, fails to pick up the change, then stop `unbound` `NetworkManager` `tailscaled` and restart each of them in sequence.
+On the other hand, apps like `tailscale` will attempt to write to `/etc/resolv.conf` which results in conflicts. `resolvconf` is an interface (standard?) to manage `/etc/resolv.conf`. Unsurprisingly, systemd has a built-in `resolvconf`, but do not be tempted! We shall use `openresolv` & `unbound`, set up below. 
+
+If the app, in this case `tailscale`, fails to pick up the change, then stop `unbound` `NetworkManager` `tailscaled` and restart each of them in sequence.
 
 ## systemd-resolved is broken fundamentally, by design
 
