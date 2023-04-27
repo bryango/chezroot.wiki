@@ -10,4 +10,4 @@
 
 ## whitelist
 
-The files that this repo tracks is defined through [`~/apps/chezroot.git/info/exclude`](https://github.com/bryango/cheznous/blob/-/apps/chezroot.git/info/exclude)
+The files that this repo tracks is defined through [`~/apps/chezroot.git/info/exclude`](https://github.com/bryango/cheznous/blob/-/apps/chezroot.git/info/exclude).
