@@ -1,6 +1,8 @@
 **chezroot** is the repo for config files from my root `/`. The name is a derivative of the home manager [**chezmoi**](chezmoi.io). Similarly, a public repo for my `$HOME` is maintained at [**bryango/cheznous**](https://github.com/bryango/cheznous), which is managed with chezmoi.
 
-## management
+The wiki will serve as a blog for sysadmin ideas realized in the chezroot repo.
+
+## root manager
 
 - the index is a bare git repo located at `$HOME/apps/chezroot.git/`
 - the repo is thus `$USER` owned, and sees only `$USER`-readable files in `/`
