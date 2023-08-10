@@ -28,4 +28,5 @@ openresolv is not very well documented (for _the uninitiated_); to understand it
 The final config is realized in
 - `/etc/resolvconf.conf`
 - `/etc/unbound`
+
 One should refer to the latest `master` for updates.
